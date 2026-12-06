@@ -14,7 +14,7 @@ from statsmodels.tsa.arima.model import ARIMA
 
 # constants
 
-DATA_PATH = "./data/processed/fulldata.csv"
+DATA_PATH = "../data/processed/fulldata.csv"
 
 STATE_COLUMN = "state"
 YEAR_COLUMN = "year"
