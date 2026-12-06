@@ -1,5 +1,35 @@
 # Final Report
 **Doyoung Kim, Coltrane Margosian, Zohaib Mohammad, Yewon Yun**
+
+## Building and Running
+### Requirements
+* Python 3
+* GNU Make
+### Installation
+Clone the repository and navigate to its root directory:
+```
+git clone https://github.com/coltranebu/cs506-final-project.git
+cd cs506-final-project
+```
+Install all project dependencies:
+```
+make install
+```
+### Running the Project
+Run the main program:
+```
+make run
+```
+### Running Tests
+Run the project's test suite:
+```
+make test
+```
+### Cleaning
+Remove Python cache files:
+```
+make clean
+```
 ## Background
 The goal of the project was to produce a model which could predict a gross housing vacancy rate given a U.S. state, a year, and their corresponding minimum wage, unemployment rate, and Zillow average home price.
 
