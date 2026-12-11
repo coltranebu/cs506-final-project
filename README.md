@@ -5,6 +5,7 @@
 ### Requirements
 * Python 3
 * GNU Make
+* pip
 ### Installation
 Clone the repository and navigate to its root directory:
 ```
