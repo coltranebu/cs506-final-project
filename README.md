@@ -31,6 +31,16 @@ Remove Python cache files:
 ```
 make clean
 ```
+### Alternative Execution
+The project can be executed by running `src/main.py` with `src/utils.py` in the same directory.
+The following libraries should be installed:
+* numpy
+* pandas
+* scikit-learn
+* statsmodels
+* matplotlib
+* plotly
+* pytest
 ## Background
 The goal of the project was to produce a model which could predict a gross housing vacancy rate given a U.S. state, a year, and their corresponding minimum wage, unemployment rate, and Zillow average home price.
 
